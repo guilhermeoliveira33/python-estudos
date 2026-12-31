@@ -1,6 +1,10 @@
-m=float(input('digite um valor em metros: '))
+print("=-="*10)
+print("CONVERSOR DE CM E MM")
+print("-="*10)
+n=float(input("Digite um valor em metros: "))
 
-c=m*100
-m=m*1000
+c=n*100
+mm=n*1000
 
-print('o valor e centimetros é {} Cm e em milimetros {} Mm'.format(c,m))
+print(f"Centímetros: {c:.2f} cm")
+print(f"Milímetros: {mm:.2f} mm")

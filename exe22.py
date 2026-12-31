@@ -27,7 +27,7 @@ print('Seu primeiro nome é {} e ele tem {} letras'.format(separa[0], len(separa
 
 # exemplos
 
-# frase = 'curso em video python '
+# frase = 'curso em video python 'D
 #  frase = frase.replace('python', 'android')
 #  print('curso in frase)
 
