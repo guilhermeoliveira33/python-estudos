@@ -1,6 +1,9 @@
-n=int(input('digite um numero: '))
-d=n*2
-t=n*3
-r=n**(1/2)
+a1 = int(input("Digite um número: "))
 
-print('o dobro é {}, e o triple é {}, e a raiz quadrada é {:.2f}'.format(d,t,r))
+d=a1*2
+t=a1*3
+sr=a1**(1/2)
+
+print(f"Dobro: {d}")
+print(f"Triplo: {t}")
+print(f"Raiz: {sr:.2f} ")

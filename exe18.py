@@ -1,15 +1,13 @@
-import math
+from math import cos, sin, tan, radians
 
-a = float(input('digite o ângulo: '))
+a = float(input('digite um ângulo: '))
 
-radianos = math.radians(a)
+radianos=radians(a)
 
-# calcular seno, cosseno e tangente
+cos=cos(radianos)
+sin=sin(radianos)
+tan=tan(radianos)
 
-seno = math.sin(radianos)
-cosseno = math.cos(radianos)
-tangente = math.tan(radianos)
-
-print('seno de {}°: {:.2f}'.format(a,seno))
-print('cosseno de {}°: {:2f}'.format(a,cosseno))
-print('tangente de {}: {:.2f}'.format(a,tangente))
+print(f"O cosseno de {a}° : {cos:.2f}")
+print(f"O seno de {a}° : {sin:.2f}")
+print(f"A tangente de {a}° : {tan:.2f}")
